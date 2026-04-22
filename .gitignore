@@ -1,0 +1,39 @@
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# Кеш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Система
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Логи
+*.log
+
+# Веса модели (большие бинарники — через Git LFS или не включать)
+*.bin
+*.safetensors
+my_finetuned_model_lab3/
+
+# Разрешаем конфиг-файлы токенизатора
+!config.json
+!tokenizer.json
+!tokenizer_config.json
+!vocab.json
+!merges.txt
+!special_tokens_map.json
+!adapter_config.json
